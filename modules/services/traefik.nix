@@ -403,7 +403,9 @@ in
                     RestrictRealtime = true;
                     RestrictNamespaces = true;
                     LockPersonality = true;
-                    MemoryDenyWriteExecute = true;
+                    # haproxy compiles its regex ACLs with PCRE2's JIT, which
+                    # needs W+X pages ("regex ... jit compilation failed").
+                    MemoryDenyWriteExecute = false;
 
                     ProtectProc = "invisible";
                     ProcSubset = "pid";
