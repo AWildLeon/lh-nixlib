@@ -39,7 +39,7 @@ jobs:
           extra_nix_config: |
             experimental-features = nix-command flakes
 
-      - uses: cachix/cachix-action@v17
+      - uses: cachix/cachix-action@v18
         with:
           name: awildleon-nixlib
           authToken: ${{ secrets.CACHIX }}
@@ -95,7 +95,7 @@ jobs:
   #         extra_nix_config: |
   #           experimental-features = nix-command flakes
 
-  #     - uses: cachix/cachix-action@v17
+  #     - uses: cachix/cachix-action@v18
   #       with:
   #         name: awildleon-nixlib
   #         authToken: ${{ secrets.CACHIX }}
