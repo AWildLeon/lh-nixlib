@@ -25,6 +25,7 @@
           ./hardware
           ./networking
           ./programs
+          ./router
           ./services
           ./security
           ./services
